@@ -51,3 +51,5 @@ Mnemonics are the building blocks of the VmDotNet assembly language. They are th
 
 ## See Also:
 [Registers](https://github.com/ShawnM427/VmDotNet/wiki/Registers)
+[Literals](https://github.com/ShawnM427/VmDotNet/wiki/Literals)
+[Labels](https://github.com/ShawnM427/VmDotNet/wiki/Labels)
