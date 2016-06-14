@@ -39,7 +39,7 @@ Mnemonics are the building blocks of the VmDotNet assembly language. They are th
 |  ADDB  | Byte                 | 0x21       | Adds the given literal to the **B** register, and sets the overflow flag if required
 |  ADCA  | Byte                 | 0x22       | Adds the given literal to the **A** register **only** if the carry flag is set
 |  ADCB  | Byte                 | 0x23       | Adds the given literal to the **B** register **only** if the carry flag is set
-|  ADDAB |                      | 0x24       | Adds the values of the **A** and **B** registers and stores the result in the **D** register. Note that this will also modify the *A* and *B* registers see [D Register]()
+|  ADDAB |                      | 0x24       | Adds the values of the **A** and **B** registers and stores the result in the **D** register. Note that this will also modify the *A* and *B* registers see [D Register](https://github.com/ShawnM427/VmDotNet/wiki/Registers#register-d)
 |  VCP   |  Register            | 0x25       | Moves the value in register **A** to the location in video memory given by the provided register
 |  STB   |  Register            | 0x26       | Stores the value in memory at the register location provided into register **B**. <br> *Ex* if **X** holds `0x000F`, then `STB ,X` will store the value at memory location `0x000F` into register **B**
 |  NOT   | Register             | 0x27       | Performs an bitwise invert on the given register
