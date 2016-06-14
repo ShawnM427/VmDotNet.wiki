@@ -50,3 +50,4 @@ Mnemonics are the building blocks of the VmDotNet assembly language. They are th
 |  ADDY  | Word                 | 0x32       | Adds the given literal to the **Y** register
 
 ## See Also:
+[Registers](https://github.com/ShawnM427/VmDotNet/wiki/Registers)
