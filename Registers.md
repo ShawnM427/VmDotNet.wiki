@@ -1,4 +1,4 @@
-# Registers 2.0
+# Registers
 
 ### Note that this is still in the planning phase, and is likely to change
 
