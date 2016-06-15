@@ -4,7 +4,7 @@
 
 This is the current plan for reworking the register system. Unlike the x86 architecture, there will not be any segment registers. All major registers will be 32 bits wide, 
 which lets us access a lot more ram. There will be 6 integer registers, as well as 3 floating point registers and 2 processor-restricted registers. The remaining registers will be for program keeping. 
-As well, some values will be accessible from within the assembler, including the instruction pointer and stack pointers. As well, not really a part of registers, but the processor flags will also be upgraded to 32 bits.
+As well, some values will be accessible from within the assembler, including the instruction pointer and stack pointers.
 
 |  Register Name       | Width (bits) | Usage                                                       |
 |----------------------|--------------|-------------------------------------------------------------|
